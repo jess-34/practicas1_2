@@ -3,3 +3,4 @@
 - Crear mi cuenta de GitHub
 - Tarea a medias (borrador)
 - Revisar documentacion de GitHub
+- Tarea mia 2
